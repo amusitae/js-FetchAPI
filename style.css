@@ -1,34 +1,98 @@
+/* إعدادات أساسية */
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Poppins', sans-serif;
   padding: 20px;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  margin: 0;
 }
 
-button {
-  margin-right: 10px;
-  padding: 10px 15px;
-  border: none;
-  background: #4CAF50;
-  color: white;
-  border-radius: 5px;
-  cursor: pointer;
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 2em;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
 }
 
-button:hover {
-  background: #45a049;
-}
-
-.card-container {
+/* الفورم */
+form {
   display: flex;
   flex-wrap: wrap;
-  gap: 15px;
-  margin-top: 20px;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
 }
 
-.card {
-  border: 1px solid #ccc;
-  padding: 15px;
-  width: 180px;
+form input {
+  flex: 1 1 200px;
+  padding: 12px;
+  border: none;
   border-radius: 8px;
-  background: #f9f9f9;
-  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  outline: none;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  font-size: 1em;
 }
+
+form button {
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* زر Fetch Cards */
+#fetchCardsBtn {
+  display: block;
+  margin: 0 auto 30px auto;
+  padding: 12px 30px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#fetchCardsBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* حاوية البطاقات */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* البطاقات */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 15px;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* صور داخل البطاقة*
